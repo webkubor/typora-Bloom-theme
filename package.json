@@ -13,12 +13,9 @@
     "package": "node scripts/package.js",
     "deploy": "npm run build && node scripts/pages.js && npx wrangler pages deploy _pages --project-name=typora-bloom-theme",
     "test:site-discovery": "npm run build && node scripts/pages.js && python3 scripts/test-site-discovery.py",
-    "check:contrast": "npm run build --silent && ui-craft"
+    "check:contrast": "npm run build --silent && node ../../agent-skills/dev-skills/ui-craft/src/cli.js"
   },
   "engines": {
     "node": ">=20.19"
-  },
-  "devDependencies": {
-    "ui-craft": "github:webkubor/ui-craft#v1.0.1"
   }
 }

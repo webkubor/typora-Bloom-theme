@@ -6,20 +6,4 @@ settings:
 
 importers:
 
-  .:
-    devDependencies:
-      ui-craft:
-        specifier: github:webkubor/ui-craft#v1.0.1
-        version: https://codeload.github.com/webkubor/ui-craft/tar.gz/fef7b65372260aaec16c770a415fad34e637ea41
-
-packages:
-
-  ui-craft@https://codeload.github.com/webkubor/ui-craft/tar.gz/fef7b65372260aaec16c770a415fad34e637ea41:
-    resolution: {gitHosted: true, tarball: https://codeload.github.com/webkubor/ui-craft/tar.gz/fef7b65372260aaec16c770a415fad34e637ea41}
-    version: 1.0.0
-    engines: {node: '>=18'}
-    hasBin: true
-
-snapshots:
-
-  ui-craft@https://codeload.github.com/webkubor/ui-craft/tar.gz/fef7b65372260aaec16c770a415fad34e637ea41: {}
+  .: {}
