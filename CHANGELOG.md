@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.1](https://github.com/webkubor/typora-Bloom-theme/compare/v1.8.0...v1.8.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* **ci:** 去掉已并入 dev-skills 的 ui-craft 死链依赖，check:contrast 直连本地检出 ([dcf03cf](https://github.com/webkubor/typora-Bloom-theme/commit/dcf03cf7e00f1c52280140118bc028daeeda170d))
+
 ## [1.8.0](https://github.com/webkubor/typora-Bloom-theme/compare/v1.7.2...v1.8.0) (2026-11-30)
 
 
