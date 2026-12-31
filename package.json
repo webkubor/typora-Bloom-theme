@@ -11,7 +11,7 @@
     "dev:typora": "node scripts/dev-typora.js",
     "validate:themes": "npm run build && node scripts/validate-theme-standard.js",
     "package": "node scripts/package.js",
-    "deploy": "npm run build && node scripts/pages.js && npx wrangler pages deploy _pages --project-name=typora-bloom-theme",
+    "deploy": "npm run build && node scripts/pages.js && cf deploy _pages",
     "test:site-discovery": "npm run build && node scripts/pages.js && python3 scripts/test-site-discovery.py",
     "check:contrast": "npm run build --silent && node ../../agent-skills/dev-skills/ui-craft/src/cli.js"
   },
